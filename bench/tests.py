@@ -61,7 +61,10 @@ def save_render(path):
 
 def eevee_gpu():
     try:
-        import gpu; return gpu.platform.renderer_get()
+        import gpu
+        try: gpu.init()   # background mode: Python's GPU module starts uninitialised
+        except Exception: pass
+        return f'{gpu.platform.renderer_get()} ({gpu.platform.backend_type_get()})'
     except Exception: return None
 
 def eevee_setup(w, h, samples=8):
