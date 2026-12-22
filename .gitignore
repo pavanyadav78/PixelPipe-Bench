@@ -1,0 +1,5 @@
+results/
+*.blend
+*.blend1
+__pycache__/
+*.mp4

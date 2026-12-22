@@ -1,0 +1,877 @@
+{
+"1": {
+"dur": 21.301916666666667,
+"lines": [
+[
+0.35,
+3.5,
+"Press this button, and your computer takes a secret exam."
+],
+[
+4.32,
+6.29,
+"If it fails, you get a black screen."
+],
+[
+7.11,
+10.09,
+"If it passes, Windows starts, and you never even knew."
+],
+[
+10.91,
+13.78,
+"Today, we go inside and watch that exam happen."
+],
+[
+14.6,
+16.33,
+"And remember this little red light."
+],
+[
+17.15,
+20.08,
+"By the end, you will know exactly what it is telling you."
+]
+]
+},
+"2": {
+"dur": 41.059041666666666,
+"lines": [
+[
+0.35,
+1.95,
+"The exam is called POST."
+],
+[
+2.77,
+4.03,
+"Power-On Self-Test."
+],
+[
+4.63,
+7.38,
+"Power-on, because it runs the moment you switch on."
+],
+[
+8.2,
+10.75,
+"Self-test, because the computer checks itself."
+],
+[
+11.57,
+12.46,
+"No teacher."
+],
+[
+13.06,
+13.98,
+"No internet."
+],
+[
+14.58,
+15.72,
+"Not even Windows."
+],
+[
+16.32,
+17.77,
+"Windows is still asleep."
+],
+[
+18.59,
+19.86,
+"Think of a school morning."
+],
+[
+20.68,
+23.22,
+"Before the lesson, the teacher takes attendance."
+],
+[
+24.04,
+24.82,
+"Processor?"
+],
+[
+25.57,
+26.19,
+"Present."
+],
+[
+26.79,
+27.43,
+"Memory?"
+],
+[
+28.18,
+28.81,
+"Present."
+],
+[
+29.41,
+30.16,
+"Graphics?"
+],
+[
+30.91,
+31.53,
+"Present."
+],
+[
+32.13,
+35.7,
+"If one important name is missing, the lesson cannot begin."
+],
+[
+36.52,
+37.43,
+"That is POST."
+],
+[
+38.03,
+39.84,
+"Roll call for computer parts."
+]
+]
+},
+"3": {
+"dur": 49.72075,
+"lines": [
+[
+0.35,
+1.51,
+"Let's meet the class."
+],
+[
+2.33,
+4.23,
+"This big board is the motherboard."
+],
+[
+5.05,
+6.29,
+"It is the school building."
+],
+[
+7.11,
+8.49,
+"Everything plugs into it."
+],
+[
+9.31,
+11.57,
+"This is the processor, or CPU."
+],
+[
+12.39,
+13.54,
+"It does the thinking."
+],
+[
+14.36,
+16.57,
+"This metal box is the power supply."
+],
+[
+17.39,
+18.55,
+"It is the canteen."
+],
+[
+19.37,
+20.51,
+"It feeds everyone."
+],
+[
+21.11,
+23.12,
+"These sticks are the memory, or RAM."
+],
+[
+23.94,
+26.52,
+"Think of a desk, where today's work is spread out."
+],
+[
+27.34,
+28.87,
+"This is the graphics card."
+],
+[
+29.69,
+31.43,
+"It draws the picture on your screen."
+],
+[
+32.25,
+33.64,
+"This is the SSD."
+],
+[
+34.46,
+37.48,
+"It is the cupboard, where Windows and your files are kept."
+],
+[
+38.3,
+39.4,
+"And this tiny chip?"
+],
+[
+40.37,
+41.71,
+"This is the examiner."
+],
+[
+42.53,
+44.9,
+"It holds a small program called the BIOS."
+],
+[
+45.72,
+48.5,
+"On newer computers, it is called UEFI."
+]
+]
+},
+"4": {
+"dur": 35.09191666666667,
+"lines": [
+[
+0.35,
+1.24,
+"Question one."
+],
+[
+1.84,
+2.96,
+"Is the power steady?"
+],
+[
+3.93,
+9.87,
+"The power supply takes electricity from the wall, and turns it into the small voltages the parts need."
+],
+[
+10.69,
+11.62,
+"Twelve volts."
+],
+[
+12.22,
+13.14,
+"Five volts."
+],
+[
+13.74,
+15.06,
+"Three point three volts."
+],
+[
+15.88,
+17.93,
+"Too low, and the parts misbehave."
+],
+[
+18.75,
+20.6,
+"Too high, and they can be damaged."
+],
+[
+21.42,
+23.97,
+"For a moment, the voltages are still climbing."
+],
+[
+24.79,
+26.0,
+"So everyone waits."
+],
+[
+26.6,
+29.72,
+"When they are steady, the power supply sends one signal."
+],
+[
+30.54,
+31.3,
+"Power good."
+],
+[
+31.9,
+33.87,
+"Only now can the processor start."
+]
+]
+},
+"5": {
+"dur": 34.952375,
+"lines": [
+[
+0.35,
+1.29,
+"Question two."
+],
+[
+1.89,
+3.26,
+"Is the processor awake?"
+],
+[
+4.23,
+7.05,
+"When the processor wakes up, it knows almost nothing."
+],
+[
+7.87,
+9.34,
+"It does not know your keyboard."
+],
+[
+10.16,
+11.74,
+"It has never heard of Windows."
+],
+[
+12.56,
+15.79,
+"It knows just one thing: where to find its first instruction."
+],
+[
+16.61,
+19.72,
+"And that place is our tiny examiner, the BIOS chip."
+],
+[
+20.54,
+24.8,
+"On many newer computers, a small security guard checks the program first."
+],
+[
+25.62,
+26.62,
+"Is it genuine?"
+],
+[
+27.37,
+27.89,
+"Good."
+],
+[
+28.49,
+29.2,
+"Carry on."
+],
+[
+29.8,
+33.73,
+"The instructions flow across the board, and the exam really begins."
+]
+]
+},
+"6": {
+"dur": 48.071,
+"lines": [
+[
+0.35,
+1.33,
+"Question three."
+],
+[
+1.93,
+3.22,
+"Is the memory working?"
+],
+[
+4.19,
+8.04,
+"First, the computer asks each stick: how big are you, and how fast?"
+],
+[
+9.01,
+10.54,
+"Then it plays a game of catch."
+],
+[
+11.36,
+13.02,
+"It throws a pattern to the memory."
+],
+[
+13.84,
+15.4,
+"One, zero, one, zero."
+],
+[
+16.22,
+17.43,
+"And it catches it again."
+],
+[
+18.25,
+19.81,
+"One, zero, one, zero."
+],
+[
+20.63,
+21.31,
+"A match!"
+],
+[
+21.91,
+22.73,
+"Why bother?"
+],
+[
+23.48,
+26.56,
+"Because memory holds everything you are doing right now."
+],
+[
+27.38,
+30.22,
+"If it forgets even one number, a game can crash."
+],
+[
+31.04,
+35.18,
+"The computer also adjusts its timing, until it stops dropping the ball."
+],
+[
+36.0,
+37.62,
+"This is called memory training."
+],
+[
+38.44,
+43.25,
+"With brand new memory, the first training can take several minutes, with a black screen."
+],
+[
+44.07,
+45.07,
+"So be patient."
+],
+[
+45.67,
+46.85,
+"Do not pull the plug."
+]
+]
+},
+"7": {
+"dur": 32.714625,
+"lines": [
+[
+0.35,
+1.28,
+"Question four."
+],
+[
+1.88,
+3.08,
+"Can we show a picture?"
+],
+[
+4.05,
+6.3,
+"Until now, your screen has been black."
+],
+[
+7.12,
+10.03,
+"The computer finds the graphics card, and wakes it up."
+],
+[
+10.85,
+13.26,
+"The card has its own small program inside."
+],
+[
+14.08,
+16.79,
+"It sends a signal down the cable, and there it is."
+],
+[
+17.61,
+18.37,
+"The logo."
+],
+[
+18.97,
+22.53,
+"When you see that logo, the hardest questions are already over."
+],
+[
+23.35,
+24.1,
+"One tip."
+],
+[
+24.7,
+27.48,
+"If the screen stays black, check the cable first."
+],
+[
+28.3,
+31.49,
+"Sometimes the computer is fine, and the cable is loose."
+]
+]
+},
+"8": {
+"dur": 37.179208333333335,
+"lines": [
+[
+0.35,
+1.34,
+"Last question."
+],
+[
+1.94,
+2.89,
+"Who else is here?"
+],
+[
+3.86,
+4.54,
+"Keyboard?"
+],
+[
+5.29,
+5.91,
+"Present."
+],
+[
+6.51,
+7.14,
+"Mouse?"
+],
+[
+7.89,
+8.51,
+"Present."
+],
+[
+9.11,
+9.8,
+"Drives?"
+],
+[
+10.55,
+11.17,
+"Present."
+],
+[
+11.77,
+16.13,
+"Now the examiner looks for a drive with an operating system, like Windows."
+],
+[
+16.95,
+17.64,
+"Found it."
+],
+[
+18.24,
+21.95,
+"The report card is signed, and the examiner hands over control."
+],
+[
+22.77,
+25.46,
+"A missing keyboard is usually just a warning."
+],
+[
+26.28,
+28.28,
+"But missing memory stops the exam."
+],
+[
+29.1,
+32.19,
+"All five questions, often in just a few seconds."
+],
+[
+33.01,
+34.06,
+"POST is finished."
+],
+[
+34.66,
+35.96,
+"Windows can wake up."
+]
+]
+},
+"9": {
+"dur": 43.06225,
+"lines": [
+[
+0.35,
+1.92,
+"But what if one part fails?"
+],
+[
+2.89,
+4.29,
+"Let's break it on purpose."
+],
+[
+5.11,
+7.33,
+"We take out the memory, and press the button."
+],
+[
+8.15,
+9.13,
+"The fans spin."
+],
+[
+9.73,
+10.72,
+"The lights glow."
+],
+[
+11.32,
+12.72,
+"But the screen stays black."
+],
+[
+13.54,
+14.84,
+"So here is the puzzle."
+],
+[
+15.66,
+19.07,
+"How can a computer ask for help, if it cannot show a picture?"
+],
+[
+20.04,
+21.48,
+"It uses sound and light."
+],
+[
+22.3,
+25.36,
+"Some computers beep, and the number of beeps is a code."
+],
+[
+26.18,
+29.39,
+"The codes are different for each brand, so check the manual."
+],
+[
+30.21,
+32.62,
+"And many motherboards have four tiny lights."
+],
+[
+33.44,
+34.32,
+"CPU."
+],
+[
+34.92,
+35.61,
+"DRAM."
+],
+[
+36.21,
+37.07,
+"VGA."
+],
+[
+37.67,
+38.24,
+"BOOT."
+],
+[
+38.84,
+41.84,
+"If one stays on, that is the question it is stuck on."
+]
+]
+},
+"10": {
+"dur": 34.10175,
+"lines": [
+[
+0.35,
+2.23,
+"Now, remember our little red light?"
+],
+[
+3.2,
+4.1,
+"Look closer."
+],
+[
+4.7,
+5.69,
+"It says DRAM."
+],
+[
+6.29,
+7.3,
+"That means memory."
+],
+[
+7.9,
+9.65,
+"So we know exactly where to look."
+],
+[
+10.47,
+11.24,
+"Switch off."
+],
+[
+11.84,
+12.88,
+"Unplug the power."
+],
+[
+13.48,
+15.65,
+"Ask an adult if it is your first time."
+],
+[
+16.47,
+19.02,
+"Then push the memory stick in, until it clicks."
+],
+[
+19.84,
+20.78,
+"Press the button."
+],
+[
+21.38,
+22.63,
+"CPU, passed."
+],
+[
+23.23,
+24.31,
+"Memory, passed."
+],
+[
+24.91,
+26.01,
+"Graphics, passed."
+],
+[
+26.61,
+27.52,
+"Boot, passed."
+],
+[
+28.12,
+29.41,
+"And there is the logo."
+],
+[
+30.23,
+32.88,
+"You just solved it, by reading one tiny light."
+]
+]
+},
+"11": {
+"dur": 44.46575,
+"lines": [
+[
+0.35,
+1.78,
+"Here is one trick to keep."
+],
+[
+2.6,
+3.73,
+"No logo at all?"
+],
+[
+4.7,
+6.25,
+"The exam is not finished."
+],
+[
+7.07,
+8.06,
+"Check the parts."
+],
+[
+8.66,
+10.68,
+"You see the logo, but no Windows?"
+],
+[
+11.65,
+13.47,
+"Then POST has probably passed."
+],
+[
+14.29,
+16.34,
+"Check the drive, or Windows itself."
+],
+[
+17.16,
+20.59,
+"And remember, POST is a quick check, not a full health test."
+],
+[
+21.41,
+24.26,
+"A weak part can pass, and still cause trouble later."
+],
+[
+25.08,
+25.63,
+"Power."
+],
+[
+26.23,
+27.01,
+"Processor."
+],
+[
+27.61,
+28.26,
+"Memory."
+],
+[
+28.86,
+29.63,
+"Graphics."
+],
+[
+30.23,
+31.07,
+"Devices."
+],
+[
+31.67,
+34.6,
+"Five questions, every time you press this button."
+],
+[
+35.42,
+38.72,
+"So send this to the friend whose computer will not start."
+],
+[
+39.54,
+40.6,
+"It may not be dead."
+],
+[
+41.42,
+43.25,
+"It may just be stuck on one question."
+]
+]
+}
+}
