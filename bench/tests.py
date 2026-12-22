@@ -65,7 +65,6 @@ def eevee_gpu():
     except Exception: return None
 
 def eevee_setup(w, h, samples=8):
-    R['eevee_gpu'] = eevee_gpu()
     s = bpy.context.scene; r = s.render
     r.engine = 'BLENDER_EEVEE'; s.eevee.taa_render_samples = samples
     s.eevee.use_raytracing = True; s.eevee.ray_tracing_method = 'SCREEN'; s.eevee.ray_tracing_options.resolution_scale = '2'
@@ -130,6 +129,7 @@ def t_eevee():
     w, h = res(*P['res']); eevee_setup(w, h); ft = []; first = []; saved = {}
     for start, n in P['segments']:
         frame(start); t = now(); bpy.ops.render.render(); first.append(now() - t)  # warm-up: shader compile, not scored
+        if not R.get('eevee_gpu'): R['eevee_gpu'] = eevee_gpu()   # known only once the GPU has rendered
         for f in range(start + 1, start + 1 + n):
             frame(f); t = now(); bpy.ops.render.render(); ft.append(now() - t)
             if P.get('save_dir'): save_render(os.path.join(P['save_dir'], f'f{len(ft):04d}.png'))

@@ -40,7 +40,7 @@ def sysinfo():
             d = json.loads(j); i.update(cpu=d['cpu'], cores=d['cores'], threads=d['threads'], ram_gb=d['ram_gb'],
                                         gpus=[f"{g['Name']} (driver {g['DriverVersion']})" for g in d['gpus']],
                                         on_battery=d.get('battery') not in (None, 2), power_plan=(d.get('power_plan') or '').split('(')[-1].rstrip(')'),
-                                        power_mode=MODES.get((d.get('mode') or '').lower(), 'Balanced' if not d.get('mode') else d.get('mode')))
+                                        power_mode=MODES.get((d.get('mode') or '').lower(), 'Balanced (default)' if not d.get('mode') else d.get('mode')))
         except Exception: pass
     else:
         i.update(cpu=platform.processor(), threads=os.cpu_count())
@@ -102,8 +102,6 @@ def report(info, res, rows, groups, overall, checks, path):
     ck = ''.join(f"<tr><td>{e(k)}</td><td>{v if v is not None else '-'} dB</td><td class='{s.lower()}'>{s}</td></tr>" for k, (v, s) in checks.items()) or '<tr><td colspan=3>No reference pictures yet</td></tr>'
     su = res.get('sustained', {}); w = su.get('fps_windows') or []; mx = max(w) if w else 1
     svg = ''.join(f'<rect x="{i * 42 + 4}" y="{120 - 110 * v / mx:.1f}" width="34" height="{110 * v / mx:.1f}" fill="#f59e0b"/><text x="{i * 42 + 21}" y="135" font-size="10" text-anchor="middle">{i * 30 + 30}s</text>' for i, v in enumerate(w))
-    used = [f"Cycles: {res.get('cycles_gpu', {}).get('backend', '-')} on {', '.join(res.get('cycles_gpu', {}).get('devices', []) or ['-'])}", f"EEVEE: {res.get('eevee_1080', {}).get('eevee_gpu') or '-'}"]
-    info = dict(info, gpu_used=used)
     sinfo = ''.join(f'<tr><td>{e(str(k))}</td><td>{e(", ".join(v) if isinstance(v, list) else str(v))}</td></tr>' for k, v in info.items())
     warn = ''
     if info.get('on_battery'): warn += '<p class="warn">The laptop was on battery. Plug it in for a fair score.</p>'
@@ -172,6 +170,7 @@ def main():
         rows.append(dict(key=k, group=g, label=lab, value=v, ref=rv, score=s, unit=unit))
     groups = {g: geomean([r['score'] for r in rows if r['group'] == g]) for g in GROUPS}
     overall = geomean([groups[g] for g in GROUPS if groups.get(g)]) if all(groups.get(g) for g in GROUPS if not (g == 'Sustained' and NO_SUST)) else None
+    info['gpu_used'] = [f"Cycles: {res.get('cycles_gpu', {}).get('backend', '-')} on {', '.join(res.get('cycles_gpu', {}).get('devices', []) or ['-'])}", f"EEVEE: {res.get('eevee_1080', {}).get('eevee_gpu') or 'not reported'}"]
     stamp = datetime.datetime.now().strftime('%Y%m%d_%H%M'); os.makedirs(os.path.join(ROOT, 'results'), exist_ok=True)
     base = os.path.join(ROOT, 'results', f'PixelPipe_{stamp}')
     json.dump(dict(system=info, scores=dict(overall=overall, **groups), tests=rows, checks=checks, details=res, minutes=round((time.time() - t_all) / 60, 1)), open(base + '.json', 'w'), indent=1)
